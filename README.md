@@ -6,6 +6,23 @@ Ayuda a **Roober Goober** a atravesar las tormentas de arena, rocas y meteoros d
 
 ---
 
+## Arte
+
+El estilo visual es principalmente binario (alto contraste), en algunas partes del juego el estilo es monocromático.
+Las referencias visuales son principalmente de juegos 1-bit art como Gato Roboto, monocromáticos como T-Rex Runner y de 16bit como Atomic Robo-Kid.
+Se busca transmitir la esencia del arte clásico en la época de grandes equipos de desarrollo, un juego puede ser divertido y visualmente distinto a lo que actualmente estamos acostumbrados. La parte visual y musical van de la mano con características que contrastan
+
+---
+
+## Música
+
+La música de Space Escape tiene una orquestación heterogénea pasando por las épocas de los 60's hasta los 90's, reuniendo instrumentos digitales, electrónicos y analógicos; los cuales contrastan.
+La música del intro es una invitación a la temática espacial. La fuerza del timbre del sintetizador y su delay nos invitan a la intriga y a querer conocer que hay más allá.
+La música y los efectos de sonidos nivel principal buscan transmitir una sensación de movimiento vertiginoso, el estilo de la música es Space Western con algunos toques de surf y guiños al hardbop.
+
+---
+
+
 ## Controles
 
 | Acción | Teclado | Mando (Gamepad) |
